@@ -1,3 +1,4 @@
+package practicals;
 //Program to demonstrate the use of inheritance and polymorphism. 
 
 import java.util.Scanner;

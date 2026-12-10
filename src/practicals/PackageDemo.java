@@ -1,3 +1,4 @@
+package practicals;
 
 import java.util.Scanner;
 

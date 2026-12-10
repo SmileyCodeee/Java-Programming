@@ -1,21 +1,17 @@
-# Java compiled files
+# Compiled Java files
 *.class
 
-# Java build output
+# Compiled output directories
 out/
 bin/
 build/
 target/
 
-# IDE configuration
+# IDE configuration files
 .idea/
-*.iml
 .vscode/
+*.iml
 
-# OS generated files
+# Operating system files
 .DS_Store
 Thumbs.db
-
-# Temporary files
-*.log
-*.tmp
