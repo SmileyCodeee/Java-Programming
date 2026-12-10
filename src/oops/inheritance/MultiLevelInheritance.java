@@ -1,4 +1,4 @@
-package oops.inheritance;
+package src.oops.inheritance;
 
 class Person
 {

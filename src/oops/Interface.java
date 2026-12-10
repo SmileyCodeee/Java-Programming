@@ -1,4 +1,4 @@
-package oops;
+package src.oops;
 import java.util.Scanner;
 
 interface Bicycle{

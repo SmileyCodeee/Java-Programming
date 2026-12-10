@@ -3,7 +3,7 @@ Java Program to find the Factorial of given number.
 For example : n = 6     1*2*3*4*5*6 = 720
 */
 
-package basic;
+package src.basic;
 import java.util.Scanner;
 
 public class Factorial {

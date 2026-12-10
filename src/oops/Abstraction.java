@@ -5,7 +5,7 @@ And an interface called Bike.
 An interface binds related methods and properties which must be fulfilled by the classes implementing it.
 */
 
-package oops;
+package src.oops;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package oops.inheritance;
+package src.oops.inheritance;
 
 import java.util.Scanner;
 
