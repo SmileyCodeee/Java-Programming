@@ -1,0 +1,9 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.import.gradle.java.home": "",
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "**/lib/**/*.jar"
+  ]
+}
