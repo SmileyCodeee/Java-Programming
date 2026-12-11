@@ -1,6 +1,6 @@
 //Single inheritance
 
-package src.oops.inheritance;
+package oops.inheritance;
 
 class Base{
    int x;

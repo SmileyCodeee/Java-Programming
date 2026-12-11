@@ -1,5 +1,5 @@
 // Java Abstract class
-package src.oops;
+package oops;
 
 abstract class Parent{
    public void Hair(){

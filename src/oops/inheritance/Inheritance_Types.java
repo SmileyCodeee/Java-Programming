@@ -6,7 +6,7 @@ Hierarchiacl = one base interited by multiple derived class
 Multilevel = more than one base class inherited by one derived class
 */
 
-package src.oops.inheritance;
+package oops.inheritance;
 import java.util.Scanner;
 
 class Base{       //Base 1

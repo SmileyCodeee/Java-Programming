@@ -1,4 +1,4 @@
-package src.oops.inheritance;
+package oops.inheritance;
 
 class Person
 {
@@ -59,14 +59,14 @@ class Administration extends Employee {
 
 public class MultiLevelInheritance {
     public static void main(String [] args ) {
-        Person p = new Person("Harshita", 21);
+        Person p = new Person("Ria", 28);
         p.display();
         
 
-        Employee e = new Employee("Anisha", 21, 5001, "Logistics");
+        Employee e = new Employee("Anisha", 20, 5001, "Product Manager");
         e.display();
         
-        Employee e2 = new Employee("Adhya", 21, 5002, "Marketing");
+        Employee e2 = new Employee("Sweta", 21, 5002, "AI Engineer");
         System.out.println("Employee ID: " + e2.getEmployeeId() + 
             ", Name: "+ e2.getName());
 
